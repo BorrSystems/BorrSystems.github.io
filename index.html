@@ -24,7 +24,7 @@
 <main class="wrap">
 <section class="hero">
 <div class="hero-copy">
-<div class="tag">r3.5 pre-release &middot; dry_run only</div>
+<div class="tag">Caelarii Ledger with R.A.H. &middot; Linux (Windows parity in development)</div>
 <h1>Caelarii Ledger with R.A.H. &mdash; Cryptographically Verified Host Telemetry &amp; Governed Containment</h1>
 <p class="lead">Every host observation is cryptographically signed, hash-chained, and independently verifiable in a local audit console that never exposes a port to the internet and cannot alter the record. Containment responds through a staged ladder &mdash; hold, block, freeze, and seal network &mdash; stopping rogue activity without blind first-hit kills, and reserving process termination strictly for owner-signed policy.</p>
 <div class="actions">
@@ -32,7 +32,7 @@
 <a class="btn ghost" href="https://github.com/BorrSystems"><span class="bt">github.com/BorrSystems</span></a>
 </div>
 <p class="note">Engine source stays private. Anyone can verify the signed receipts.</p>
-<p class="note">Runs on Linux today (r3.5 R.A.H. dry-run). Caelarii Ledger v0.1 runs on Windows and Linux; full Windows R.A.H. parity is in development.</p>
+<p class="note">Runs on Linux today. Caelarii Ledger v0.1 runs on Windows and Linux; full Windows R.A.H. parity is in development.</p>
 </div>
 <figure class="hero-plate bezel">
 <img class="hero-bg" src="assets/caelarii-hero.jpg" alt="" width="1600" height="900">
@@ -67,13 +67,15 @@
 <a class="btn" href="downloads/caelarii-ledger-r35-proof-packet.zip" download><span class="bt">&darr; Download the Proof Packet</span><span class="bs">20.8 KB &middot; SHA-256 1a284ec1b356b9e06bc1e6db72b0e8cfcbec874b9725f37aa89dc83fcd939f12</span></a>
 </div>
 
-<h2 id="quickstart">Quick-start (Linux, dry_run, local only)</h2>
-<pre>cd packs/bastion-r35-dryrun-bundle-r3
-./bin/VERIFY-BUNDLE.sh
-sudo ./bin/INSTALL-DRYRUN.sh --check-only
-sudo ./bin/INSTALL-DRYRUN.sh --confirm-install
-# console: http://127.0.0.1:8890  (ssh -L 8890:127.0.0.1:8890 you@host)</pre>
-<p class="note">The r3.5 R.A.H. dry-run bundle runs on Linux today. Full Windows R.A.H. parity is in development; Caelarii Ledger v0.1 already runs on Windows and Linux.</p>
+<h2 id="quickstart">Quick-start: verify the Proof Packet yourself</h2>
+<pre># 1. Download caelarii-ledger-r35-proof-packet.zip from the button above
+# 2. Check the download: SHA-256 1a284ec1b356b9e06bc1e6db72b0e8cfcbec874b9725f37aa89dc83fcd939f12
+unzip caelarii-ledger-r35-proof-packet.zip
+cd caelarii-ledger-r35-proof-packet
+sha256sum -c SHA256SUMS.txt
+python3 VERIFY-RECEIPTS.py
+# expect: 61/61 PASS</pre>
+<p class="note">Python 3 standard library only. No install and no network needed. Runs on Linux, macOS and Windows (use <code>python</code> and <code>certutil -hashfile</code> on Windows).</p>
 
 <h2 id="screens">Console screenshots</h2>
 <div class="grid g2">
@@ -84,7 +86,7 @@ sudo ./bin/INSTALL-DRYRUN.sh --confirm-install
 <h2 id="next">Coming next (in development)</h2>
 <div class="bezel"><ul class="clean">
 <li><b>Caelarii Bastion:</b> dedicated network-gateway appliance and Bastion OS</li>
-<li>Console r5: live collector-health wiring and a clearer DRY-RUN badge</li>
+<li>Console r5: live collector-health wiring and a clearer status display</li>
 <li>Off-box witness and Key-Wheel KR2 rotation</li>
 <li>Auto-Baseline policy synthesizer from long passive captures</li>
 <li>Caelarii Family and Classroom modes</li>
