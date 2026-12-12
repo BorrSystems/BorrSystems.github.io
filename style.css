@@ -68,3 +68,8 @@ footer .foot-brand span{color:var(--dim)}
 /* Sticky-nav jump offset: keep section titles fully visible below the 56px nav bar */
 h2[id],[id]{scroll-margin-top:96px}
 @media(max-width:820px){h2[id],[id]{scroll-margin-top:128px}}
+
+/* Console screenshots */
+.screen-card{margin:0;padding:10px}
+.screen-card img{width:100%;height:auto;display:block;border-radius:6px}
+.screen-card figcaption{margin-top:10px;text-align:center;font-size:13px;color:var(--dim)}
