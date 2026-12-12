@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caelarii Ledger with R.A.H. - Cryptographically Verified Host Telemetry &amp; Governed Containment</title>
+<meta name="description" content="Hash-chained, Ed25519-signed host telemetry with a local audit console and a formally verified contract spine. Pre-release r3.5.">
+<meta name="theme-color" content="#0b0d0c">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-256.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Caelarii Ledger with R.A.H.">
+<meta property="og:description" content="Cryptographically verified host telemetry and governed containment. From BorrSystems.">
+<meta property="og:image" content="assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/og-card.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap"><span class="brand"><img class="navmark" src="assets/caelarii-ledger-icon.png" alt="Caelarii Ledger icon" width="641" height="463">CAELARII LEDGER &middot; R.A.H.</span><a href="#spine">Spine</a><a href="#proof">Proof</a><a href="#quickstart">Quick-start</a><a href="#screens">Console</a><a href="#next">Coming next</a></div></nav>
+<main class="wrap">
+<section class="hero">
+<div class="hero-copy">
+<div class="tag">r3.5 pre-release &middot; dry_run only</div>
+<h1>Caelarii Ledger with R.A.H. &mdash; Cryptographically Verified Host Telemetry &amp; Governed Containment</h1>
+<p class="lead">Every host observation is cryptographically signed, hash-chained, and independently verifiable in a local audit console that never exposes a port to the internet and cannot alter the record. Containment responds through a staged ladder &mdash; hold, block, freeze, and seal network &mdash; stopping rogue activity without blind first-hit kills, and reserving process termination strictly for owner-signed policy.</p>
+<div class="actions">
+<a class="btn" href="downloads/caelarii-ledger-r35-proof-packet.zip" download><span class="bt">&darr; Download the Proof Packet</span><span class="bs">20.8 KB &middot; SHA-256 1a284ec1b356&hellip;</span></a>
+<a class="btn ghost" href="https://github.com/BorrSystems"><span class="bt">github.com/BorrSystems</span></a>
+</div>
+<p class="note">Engine source stays private. Anyone can verify the signed receipts.</p>
+<p class="note">Runs on Linux today (r3.5 R.A.H. dry-run). Caelarii Ledger v0.1 runs on Windows and Linux; full Windows R.A.H. parity is in development.</p>
+</div>
+<figure class="hero-plate bezel">
+<img class="hero-bg" src="assets/caelarii-hero.jpg" alt="" width="1600" height="900">
+<img class="hero-emblem" src="assets/caelarii-ledger-lockup.png" alt="Caelarii Ledger logo: an open book with a checkmark seal, beside the words Caelarii Ledger" width="1047" height="219">
+<figcaption>CAELARII LEDGER WITH R.A.H. &middot; FROM BORRSYSTEMS</figcaption>
+</figure>
+</section>
+
+<h2 id="spine">Architecture spine</h2>
+<div class="bezel"><div class="spine">
+<div class="st"><b>01 C1 COLLECTORS</b>procs, sockets, integrity, health. Zero-privilege user.</div>
+<div class="st"><b>02 ED25519 HASH CHAINS</b>One chain per source, signed, segment-ordered.</div>
+<div class="st"><b>03 DAFNY-VERIFIED CONTRACT</b>Schemas, receipts, owner-signed policy.</div>
+<div class="st"><b>04 LOCAL AUDIT CONSOLE</b>Local-only (zero internet exposure), non-mutating by design, re-verifies every signature and hash live.</div>
+<div class="st"><b>05 CONTAINMENT LADDER</b>hold, block, freeze, seal network; owner-signed kill only.</div>
+</div></div>
+
+<h2 id="proof">Verified engineering proof</h2>
+<div class="grid g4">
+<div class="meter"><div class="v">1,107</div><div class="k">unique tests recorded</div></div>
+<div class="meter"><div class="v">250</div><div class="k">Dafny items verified, 0 errors</div></div>
+<div class="meter"><div class="v">11</div><div class="k">sealed packs + bundle</div></div>
+<div class="meter"><div class="v amber">22/22</div><div class="k">UI mutants rejected</div></div>
+</div>
+<div class="grid g2" style="margin-top:16px">
+<div class="bezel"><span class="led"></span><b>In-browser SHA-256</b><p>Open any record in the console and recompute its hash in your browser. It must match the stored hash and the signature must verify.</p></div>
+<div class="bezel"><span class="led amber"></span><b>Counts, stated precisely</b><p>1,226 total counts two carried re-runs. 510 files are SHA-256 sealed in the internal build; this repo is a scrubbed export with its own sums and a few private-fixture tests skipped. See the README.</p></div>
+</div>
+
+<div class="bezel dl"><span class="led"></span><b>Proof Packet &mdash; verify it yourself</b>
+<p>61 signed, hash-chained receipts, the public verification key, a standalone verifier and the engineering counts. No engine source and no keys. Unzip, then run <code>python3 VERIFY-RECEIPTS.py</code> and expect <code>61/61 PASS</code>.</p>
+<a class="btn" href="downloads/caelarii-ledger-r35-proof-packet.zip" download><span class="bt">&darr; Download the Proof Packet</span><span class="bs">20.8 KB &middot; SHA-256 1a284ec1b356b9e06bc1e6db72b0e8cfcbec874b9725f37aa89dc83fcd939f12</span></a>
+</div>
+
+<h2 id="quickstart">Quick-start (Linux, dry_run, local only)</h2>
+<pre>cd packs/bastion-r35-dryrun-bundle-r3
+./bin/VERIFY-BUNDLE.sh
+sudo ./bin/INSTALL-DRYRUN.sh --check-only
+sudo ./bin/INSTALL-DRYRUN.sh --confirm-install
+# console: http://127.0.0.1:8890  (ssh -L 8890:127.0.0.1:8890 you@host)</pre>
+<p class="note">The r3.5 R.A.H. dry-run bundle runs on Linux today. Full Windows R.A.H. parity is in development; Caelarii Ledger v0.1 already runs on Windows and Linux.</p>
+
+<h2 id="screens">Console screenshots</h2>
+<div class="grid g2">
+<div class="slot"><div class="m">Slot 01</div>Live pre-release screenshots &mdash; ready to drop in after UI polish<br>Simple Operator view</div>
+<div class="slot"><div class="m">Slot 02</div>Live pre-release screenshots &mdash; ready to drop in after UI polish<br>Signed receipt and in-browser hash check</div>
+</div>
+
+<h2 id="next">Coming next (in development)</h2>
+<div class="bezel"><ul class="clean">
+<li><b>Caelarii Bastion:</b> dedicated network-gateway appliance and Bastion OS</li>
+<li>Console r5: live collector-health wiring and a clearer DRY-RUN badge</li>
+<li>Off-box witness and Key-Wheel KR2 rotation</li>
+<li>Auto-Baseline policy synthesizer from long passive captures</li>
+<li>Caelarii Family and Classroom modes</li>
+</ul></div>
+
+<footer>
+<div class="foot-brand"><img src="assets/borrsystems-lockup.png" alt="BorrSystems" width="987" height="308"><span>Caelarii is a BorrSystems product.</span></div>
+<div>Caelarii Ledger with R.A.H. r3.5 pre-release &middot; License: Proprietary / Evaluation pre-release, final license pending &middot; Borr / BorrSystems</div>
+</footer>
+</main>
+</body>
+</html>
