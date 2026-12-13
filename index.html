@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Caelarii Ledger with R.A.H. &mdash; Rogue Agent Hunter</title>
-<meta name="description" content="Hash-chained, Ed25519-signed host telemetry with a local audit console and a formally verified contract spine. Pre-release r3.5.">
+<meta name="description" content="BorrSystems research: Caelarii Ledger is local-first governance, memory custody, and tamper-proof linked digital seals. R.A.H. (Rogue Agent Hunter) is staged, owner-signed containment. r3.5 pre-release runs on Linux.">
 <meta name="theme-color" content="#0b0d0c">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon-256.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Caelarii Ledger with R.A.H. &mdash; Rogue Agent Hunter">
-<meta property="og:description" content="Cryptographically verified host telemetry and governed containment. From BorrSystems.">
+<meta property="og:description" content="Local-first governance and staged containment for machines that run AI agents. From BorrSystems.">
 <meta property="og:image" content="assets/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,19 +20,18 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><div class="wrap"><span class="brand"><img class="navmark" src="assets/caelarii-ledger-icon.png" alt="Caelarii Ledger icon" width="641" height="463">CAELARII LEDGER &middot; R.A.H.</span><a href="#spine">Spine</a><a href="#proof">Proof</a><a href="#proof">Quick-start</a><a href="#screens">Console</a><a href="#next">Coming next</a></div></nav>
+<nav><div class="wrap"><span class="brand"><img class="navmark" src="assets/caelarii-ledger-icon.png" alt="Caelarii Ledger icon" width="641" height="463">CAELARII LEDGER &middot; R.A.H.</span><a href="#why">Why</a><a href="#architecture">Architecture</a><a href="#use-cases">Use cases</a><a href="#screens">Console</a><a href="#next">Coming next</a></div></nav>
 <main class="wrap">
 <section class="hero">
 <div class="hero-copy">
-<div class="tag">Caelarii Ledger with R.A.H. &middot; Linux (Windows parity in development)</div>
+<div class="tag">BorrSystems research lab &middot; r3.5 pre-release &middot; Linux today</div>
 <h1>Caelarii Ledger with R.A.H. &mdash; Rogue Agent Hunter</h1>
-<p class="lead">Your computer's tamper-proof security log and active bodyguard against rogue AI agents and unauthorized programs. Caelarii Ledger keeps an unchangeable record of what runs on your machine and what tries to connect in or out &mdash; viewable only on your own screen, never exposed to the internet. When something steps out of line, R.A.H. stops it safely in stages &mdash; holding, blocking, freezing, or sealing the network so nothing spreads &mdash; and only shuts down a program under rules you personally approved.</p>
+<p class="lead">A local-first system for machines that run software, including autonomous AI agents. Caelarii Ledger keeps governance, memory custody, and a chain of tamper-proof digital seals on the computer you own. R.A.H. (Rogue Agent Hunter) contains what steps out of line, in stages you set, under your own owner key.</p>
 <div class="actions">
-<a class="btn" href="downloads/caelarii-ledger-r35-proof-packet.zip" download><span class="bt">&darr; Download the Proof Packet</span><span class="bs">20.8 KB &middot; SHA-256 1a284ec1b356&hellip;</span></a>
 <a class="btn ghost" href="https://github.com/BorrSystems"><span class="bt">github.com/BorrSystems</span></a>
 </div>
-<p class="note">Engine source stays private. Anyone can verify the signed receipts.</p>
-<p class="note">Runs on Linux today. Caelarii Ledger v0.1 runs on Windows and Linux; full Windows R.A.H. parity is in development.</p>
+<p class="note">r3.5 pre-release runs on Linux today. Caelarii Ledger v0.1 runs on Windows and Linux. Full Windows Rogue Agent Hunter parity is in development.</p>
+<p class="note">The counted baseline sits with the foundation below. Visibility, memory governance, and the moving defense are in development, with no ship date.</p>
 </div>
 <figure class="hero-plate bezel">
 <img class="hero-bg" src="assets/caelarii-hero.jpg" alt="" width="1600" height="900">
@@ -41,67 +40,172 @@
 </figure>
 </section>
 
-<h2>What Caelarii Ledger and R.A.H. do</h2>
+<h2 id="why">What it is, and why it matters</h2>
+<h3>What it is</h3>
+<div class="prose">
+<p>Caelarii is built for one boundary: the computer you own. Governance, the record, and the decision to contain a program stay on that machine, under your owner key.</p>
+</div>
 <div class="grid g2">
-<div class="bezel"><span class="led"></span><b>Caelarii Ledger (the tamper-proof record)</b><p>Watches what's running on your computer and locks every entry with a tamper-proof digital seal linked to the one before it. If anything tries to hide its tracks or alter even one detail, the seal breaks and you see it immediately.</p></div>
-<div class="bezel"><span class="led amber"></span><b>R.A.H. &mdash; Rogue Agent Hunter (the active defense)</b><p>Spots rogue agents or suspicious programs in real time and contains them step by step &mdash; hold, block, freeze, or seal the network &mdash; without breaking your machine on a false alarm. Every rule is customizable to your own system and network requirements, and no program gets shut down unless your own signed rules allow it.</p></div>
+<div class="bezel"><span class="led"></span><b>Caelarii Ledger</b><p>Local-first governance and memory custody. Every entry receives a tamper-proof digital seal linked to the one before it. Change a past detail and that link fails in the open, on your own screen. Zero AI on the deterministic control path. Zero cloud lock-in. What the Ledger accepts is controlled by your own owner key.</p></div>
+<div class="bezel"><span class="led amber"></span><b>R.A.H. &mdash; Rogue Agent Hunter</b><p>Customizable active defense for your own system and network requirements. Containment is a calm staged ladder &mdash; hold, block, freeze, seal the network, and kill only by owner-signed policy &mdash; with a rollback when a step was a false alarm. A first hit is not a kill switch.</p></div>
 </div>
 
-<h2 id="spine">Architecture spine</h2>
-<div class="bezel"><div class="spine">
-<div class="st"><b>01 C1 COLLECTORS</b>procs, sockets, integrity, health. Zero-privilege user.</div>
-<div class="st"><b>02 ED25519 HASH CHAINS</b>One chain per source, signed, segment-ordered.</div>
-<div class="st"><b>03 DAFNY-VERIFIED CONTRACT</b>Schemas, receipts, owner-signed policy.</div>
-<div class="st"><b>04 LOCAL AUDIT CONSOLE</b>Local-only (zero internet exposure), non-mutating by design, re-verifies every signature and hash live.</div>
-<div class="st"><b>05 CONTAINMENT LADDER</b>hold, block, freeze, seal network; owner-signed kill only.</div>
-</div></div>
+<h3>Why it matters</h3>
+<div class="prose">
+<p>Autonomous AI agents and modern intrusion tools act at machine speed, inside a real operating system and on a real network. They call tools, write files, open sockets, and rewrite scratch memory in the gap between glances. The interesting failures are local: a prompt that talks an agent into a tool it should not call, a credential read from a file the agent can see, a loop that keeps acting after the person has looked away.</p>
+<p>A static firewall enforces a fixed rule on traffic that crosses a line it can see. An agent that stays on the host, or that uses an allowed protocol for a purpose the rule never named, is outside that picture. A cloud-only log is a copy that lives somewhere else, written after the fact, and it does not exist in a room that forbids outbound telemetry. A design that asks an AI model to police another AI model has a structural crack: the attacker needs one success, once, and a probabilistic filter can be persuaded, poisoned, or simply wrong on the draw.</p>
+<p>Caelarii is built to reverse that imbalance with properties a person can check. Verdicts are deterministic math: the same inputs produce the same decision, and no model sits on that path. History is a chain of tamper-proof digital seals, each linked to the one before it, so a missing or edited step is visible. Containment is staged and reversible, so a false alarm does not destroy the machine, and kill happens only under an owner-signed policy. The defense surface itself is meant to move, so a map drawn yesterday is not a map of the machine today. That moving surface is active research, described under Coming next. The deterministic core and the ladder are the r3.5 pre-release, running on Linux today.</p>
+</div>
 
-<h2 id="proof">Verified engineering proof</h2>
+<h2 id="architecture">Architecture</h2>
+<div class="prose">
+<p>The system is a set of cells composed into one organism. The foundation below is what the r3.5 pre-release runs on Linux today. The outer shell, the wider sensors, and the memory pipeline are in development.</p>
+</div>
+
+<div class="bezel">
+<h3><span class="led"></span>Cells, then an organism</h3>
+<div class="prose">
+<p>Caelarii is assembled from small, self-contained, single-purpose cells, each with its own strict boundary, its own deterministic contract, its own formal verification, and its own tamper-proof digital seal linked to the one before it.</p>
+<p>Every cell follows that same contract and the same sealing discipline. A cell can be tested, upgraded, quarantined, or replaced on its own, then composed with the others into one resilient, self-defending organism.</p>
+</div>
+<div class="grid g3 roles">
+<div><b>Ledger</b><p>Memory and nervous system. Governance, custody of local memory, and the seal chain.</p></div>
+<div><b>R.A.H.</b><p>Immune response. Rogue Agent Hunter: staged, reversible containment under your owner key.</p></div>
+<div><b>Outer shell</b><p>The recursive shifting defense, in development, moves around a fixed Ledger core. Federated cloud cells wait until this shell is proven.</p></div>
+</div>
+</div>
+
+<h3>Foundation, running today</h3>
+<div class="prose">
+<p>r3.5 pre-release on Linux. Caelarii Ledger v0.1 also runs on Windows and Linux. Full Windows Rogue Agent Hunter parity is in development. The path from an observation to a containment step is five cells, in order.</p>
+</div>
+<div class="bezel"><div class="spine">
+<div class="st"><b>01 COLLECTORS</b>Processes, sockets, integrity, health. Zero-privilege user.</div>
+<div class="st"><b>02 ED25519 HASH CHAINS</b>Linked tamper-proof digital seals. One signed chain per source.</div>
+<div class="st"><b>03 DAFNY-VERIFIED CONTRACT</b>Deterministic contracts: schemas, seals, owner-signed policy.</div>
+<div class="st"><b>04 LOCAL AUDIT CONSOLE</b>Simple Operator. Local-only, zero internet exposure, non-mutating.</div>
+<div class="st"><b>05 CONTAINMENT LADDER</b>hold, block, freeze, seal network; kill only by owner-signed policy.</div>
+</div>
+<div class="ladder" aria-label="Staged containment ladder"><span>hold</span><span class="arr" aria-hidden="true">&rarr;</span><span>block</span><span class="arr" aria-hidden="true">&rarr;</span><span>freeze</span><span class="arr" aria-hidden="true">&rarr;</span><span>seal network</span><span class="arr" aria-hidden="true">&rarr;</span><span>kill only by owner-signed policy</span></div>
+</div>
+
+<div class="prose foundation">
+<p><b>Zero-privilege collectors.</b> The collectors watch processes, sockets, file integrity, and host health. They run as a user without elevated privilege. They report what they saw. They do not grant themselves a way around the operating system to do it.</p>
+<p><b>Linked Ed25519 hash chains.</b> Each source has its own chain. Each new record carries a tamper-proof digital seal linked to the seal before it, signed with Ed25519. Editing an earlier record breaks the link. The break is a fact the next check can show, not a judgment call.</p>
+<p><b>Dafny-verified deterministic contracts.</b> The shape of a record, the shape of a seal, and the shape of an owner-signed policy are contracts checked with Dafny. The same inputs produce the same acceptance or the same refusal. Zero AI on this path.</p>
+<p><b>Local audit console.</b> Simple Operator is the view that runs in the r3.5 pre-release. It stays on the machine, with zero internet exposure. It recomputes hashes and checks signatures live. It does not rewrite the chain to make a record look healthy.</p>
+<p><b>Staged containment.</b> When owner-signed policy says an event is out of bounds, Rogue Agent Hunter walks a fixed ladder: hold, then block, then freeze, then seal the network. Kill is only the last step, and only when that same owner-signed policy allows it. There is no blind first-hit kill switch. A step taken on a false alarm can be rolled back.</p>
+</div>
+
+<h3>Verified engineering baseline (r3.5 pre-release)</h3>
+<div class="prose">
+<p>Lab counts from the Linux r3.5 pre-release. They measure the foundation above. They do not measure the work listed under Coming next.</p>
+</div>
 <div class="grid g4">
 <div class="meter"><div class="v">1,107</div><div class="k">unique tests recorded</div></div>
-<div class="meter"><div class="v">250</div><div class="k">Dafny items verified, 0 errors</div></div>
-<div class="meter"><div class="v">11</div><div class="k">sealed packs + bundle</div></div>
+<div class="meter"><div class="v">250</div><div class="k">Dafny items verified,<br>0 errors</div></div>
 <div class="meter"><div class="v amber">22/22</div><div class="k">UI mutants rejected</div></div>
-</div>
-<div class="grid g2" style="margin-top:16px">
-<div class="bezel"><span class="led"></span><b>In-browser SHA-256</b><p>Open any record in the console and recompute its hash in your browser. It must match the stored hash and the signature must verify.</p></div>
-<div class="bezel"><span class="led amber"></span><b>Counts, stated precisely</b><p>1,226 total counts two carried re-runs. 510 files are SHA-256 sealed in the internal build; this repo is a scrubbed export with its own sums and a few private-fixture tests skipped. See the README.</p></div>
+<div class="meter"><div class="v">11</div><div class="k">sealed packs + bundle</div></div>
 </div>
 
-<div class="bezel dl"><span class="led"></span><b>Proof Packet &mdash; verify it yourself</b>
-<p>61 signed, hash-chained receipts, the public verification key, a standalone verifier and the engineering counts. No engine source and no keys. Unzip, then run <code>python3 VERIFY-RECEIPTS.py</code> and expect <code>61/61 PASS</code>.</p>
-<a class="btn" href="downloads/caelarii-ledger-r35-proof-packet.zip" download><span class="bt">&darr; Download the Proof Packet</span><span class="bs">20.8 KB &middot; SHA-256 1a284ec1b356b9e06bc1e6db72b0e8cfcbec874b9725f37aa89dc83fcd939f12</span></a>
+<h2 id="use-cases">Where it helps</h2>
+<div class="prose">
+<p>Four settings the lab is built for. Each card names what the foundation can do today, and what is still in development.</p>
 </div>
-
-<h2 id="quickstart">Quick-start: verify the Proof Packet yourself</h2>
-<pre># 1. Download caelarii-ledger-r35-proof-packet.zip from the button above
-# 2. Check the download: SHA-256 1a284ec1b356b9e06bc1e6db72b0e8cfcbec874b9725f37aa89dc83fcd939f12
-unzip caelarii-ledger-r35-proof-packet.zip
-cd caelarii-ledger-r35-proof-packet
-sha256sum -c SHA256SUMS.txt
-python3 VERIFY-RECEIPTS.py
-# expect: 61/61 PASS</pre>
-<p class="note">Python 3 standard library only. No install and no network needed. Runs on Linux, macOS and Windows (use <code>python</code> and <code>certutil -hashfile</code> on Windows).</p>
+<div class="grid cases">
+<article class="bezel usecase"><span class="idx">01</span><h3>Autonomous AI agents and local workstations</h3><p>The failures that matter here are concrete: prompt injection that steers a tool call, a tampered tool, a runaway loop, credential theft from a file the agent can read, and memory that has been poisoned so later answers rest on a lie. The Ledger's foundation job is action provenance &mdash; what ran, and the tamper-proof digital seal linked to the one before it. Rogue Agent Hunter's foundation job is to hold, block, freeze, or seal the network before a bad step spreads, and to kill a program only under owner-signed policy. Naming the exact prompt and tool in one continuous trace, and refusing to promote poisoned memory, are in development. So is deterministic fleet scheduling: local code runs the checks at zero AI tokens, a signed wake goes out only when work is due, and Rogue Agent Hunter blocks runaway loops and off-schedule wakes.</p></article>
+<article class="bezel usecase"><span class="idx">02</span><h3>Local-first personal and small-team infrastructure</h3><p>A home lab or a small team that will not ship telemetry to a vendor still needs to see its Windows and Linux machines and the network between them, and still needs containment it can tune. Today the audit console stays on the machine, with zero internet exposure, and the ladder is customizable to that system's own requirements. Full host, network, and cross-machine visibility &mdash; including the LAN path &mdash; is the visibility work under Coming next. Fleet scheduling, also in development, keeps reminders and condition checks on the machine and seals each wake to the Ledger. The design does not add a cloud account to make the record exist.</p></article>
+<article class="bezel usecase"><span class="idx">03</span><h3>High-assurance labs and regulated environments</h3><p>These rooms need evidence a second party can check, and rules of engagement a person signed. The seal chain is tamper-evident in the r3.5 foundation. Owner-signed policy is the rule of engagement for every containment step, including kill. Quantum-resistant keylocks, hardware-isolated local quarantine, and a defense surface that keeps moving are in development. They wrap the same Ledger core. They do not replace the owner key or the deterministic contract. Later, and only after that core and shield are proven, federated cloud cells can share signed threat patterns across independent nodes, with private data kept on the owning node.</p></article>
+<article class="bezel usecase"><span class="idx">04</span><h3>Families and classrooms</h3><p>The person at the keyboard should be able to read the switch. Family and Classroom modes &mdash; plain-English operator controls, guardrails for devices and the network, and local oversight &mdash; are in development. They are aimed at the same local console and the same owner key. Oversight stays in the room. The design does not add a cloud service watching the household or the class.</p></article>
+</div>
 
 <h2 id="screens">Console screenshots</h2>
+<div class="prose">
+<p>Simple Operator, the local audit console in the r3.5 pre-release. It runs on the machine. It is not exposed to the internet.</p>
+</div>
 <div class="grid g2">
-<figure class="bezel screen-card"><img src="assets/screen-operator.png" alt="Caelarii Ledger with R.A.H. Simple Operator view: 5 of 5 chains verified, collector health all green, R.A.H. staged containment ladder, and recent verified activity" width="1440" height="900" loading="lazy"><figcaption>Simple Operator view &mdash; local-only audit console, collector health, and R.A.H. staged containment</figcaption></figure>
-<figure class="bezel screen-card"><img src="assets/screen-verify.png" alt="Signed Ledger entry with its hash chain link, Ed25519 signature valid, and recomputed SHA-256 match, chain intact" width="1440" height="900" loading="lazy"><figcaption>Live verification &mdash; tamper-proof digital seal, hash chain link, and in-browser SHA-256 check</figcaption></figure>
+<figure class="bezel screen-card"><img src="assets/screen-operator.png" alt="Caelarii Ledger with R.A.H. (Rogue Agent Hunter) Simple Operator view: 5 of 5 chains verified, collector health all green, staged containment ladder, and recent verified activity" width="1440" height="900" loading="lazy"><figcaption>Simple Operator &mdash; local audit console, collector health, and the Rogue Agent Hunter containment ladder</figcaption></figure>
+<figure class="bezel screen-card"><img src="assets/screen-verify.png" alt="Signed Ledger entry with its hash chain link, Ed25519 signature valid, and recomputed SHA-256 match, chain intact" width="1440" height="900" loading="lazy"><figcaption>A sealed entry &mdash; tamper-proof digital seal, link to the seal before it, signature check, and recomputed hash</figcaption></figure>
 </div>
 
 <h2 id="next">Coming next (in development)</h2>
-<div class="bezel"><ul class="clean">
-<li><b>Caelarii Bastion:</b> dedicated network-gateway appliance and Bastion OS</li>
-<li><b>Command Center mode:</b> deeply customizable movable, resizable live-streaming telemetry panes and 3D agent workflow tracing</li>
-<li>Console r5: live collector-health wiring and a clearer status display</li>
-<li>Off-box witness and Key-Wheel KR2 rotation</li>
-<li>Auto-Baseline policy synthesizer from long passive captures</li>
-<li>Caelarii Family and Classroom modes</li>
-</ul></div>
+<div class="prose">
+<p>Active research. None of this is in the r3.5 pre-release, and none of it has a date. The foundation above stays the core these cells attach to.</p>
+</div>
+<div class="stack">
+<article class="bezel">
+<h3><span class="led"></span>Full-stack host, network, and AI visibility</h3>
+<div class="prose">
+<p>The r3.5 collectors cover processes, sockets, integrity, and health. This work extends that picture across the host, the network, and the agent, on Windows and on Linux, so a single action can be followed from the prompt that asked for it to the packet that carried it.</p>
+</div>
+<ul class="clean">
+<li><b>Host.</b> Process trees, scripts, file integrity, USB devices, and CPU, RAM, disk, and GPU use.</li>
+<li><b>Network.</b> IPv4 and IPv6, TCP, UDP, QUIC, and DNS, plus JA4+ fingerprints of encrypted traffic. The fingerprint names the shape of the flow. It does not break the encryption.</li>
+<li><b>Agent path.</b> One continuous trace from the prompt, to the tool the agent called, to the packet on the wire.</li>
+<li><b>Cross-machine pulse.</b> A signed heartbeat between machines every 60 seconds. When a machine stops signing in, the others have a sealed record of the silence.</li>
+</ul>
+</article>
+
+<article class="bezel">
+<h3><span class="led"></span>Deterministic AI memory governance</h3>
+<div class="prose">
+<p>Local AI memory is custody, not a pile of chat a model may reread at will. A fact moves through four stages on the machine. The stages are deterministic. Zero AI on the control path that accepts or refuses a promotion. Mechanical guards keep private files on the machine: they are not copied off to produce an answer.</p>
+</div>
+<ul class="clean">
+<li><b>1. Long-conversation retrieval.</b> Find the earlier turn the current question actually depends on.</li>
+<li><b>2. Structured knowledge store.</b> Keep facts in a fixed shape, so later checks have something stable to compare.</li>
+<li><b>3. Conflict and authority arbitration.</b> When two memories disagree, a fixed rule decides which one stands and whose authority it rests on.</li>
+<li><b>4. Owner-signed promotion gate.</b> A fact becomes lasting knowledge only when your owner key signs the promotion.</li>
+</ul>
+</article>
+
+<article class="bezel">
+<h3><span class="led"></span>Deterministic AI fleet scheduling and zero-compute wakes</h3>
+<div class="prose">
+<p>Schedules, condition checks, and workflow reminders run locally, in deterministic code. A tick spends zero AI tokens and no cloud compute. Only when real work is due does Caelarii send a signed, sealed wake to the right agent. Every tick, wake, handoff, and budget metric is recorded in Caelarii Ledger, under a tamper-proof digital seal linked to the one before it. Rogue Agent Hunter blocks runaway loops and wakes that fall outside the schedule.</p>
+</div>
+</article>
+
+<article class="bezel">
+<h3><span class="led amber"></span>Recursive machine-speed moving target defense (North-Star Shield)</h3>
+<div class="prose">
+<p>The outer shell of the organism. North-Star Shield. Decoys, routes, and keys are built to move at machine speed. Three things stay fixed at the center: your owner key, the deterministic gate, and the Caelarii Ledger chain of tamper-proof digital seals.</p>
+</div>
+<ul class="clean">
+<li><b>Rotating ephemeral canaries.</b> Short-lived decoy files, fake credentials, and trap ports, stamped to the session. A touch seals the exact agent, the exact prompt, and the exact sandbox that touched it.</li>
+<li><b>Multi-worldline sandbox routing.</b> Suspect activity is diverted into a disposable shadow worldline: a honey environment with realistic decoys and simulated replies. The real system stays untouched. The playbook that runs there is sealed to the Ledger. Before a risky change is committed on the real system, a dry-run clone executes it first.</li>
+<li><b>Hybrid post-quantum keylocks and crypto-shredding.</b> Each worldline gets short-lived quantum-resistant keys. On exit, or when a canary is touched, those keys wipe from memory at once, and the sandbox becomes unreadable.</li>
+<li><b>Hardware-isolated local quarantine.</b> Disposable local virtual machines boot from a clean snapshot. A deep operating-system exploit stays inside the machine that was meant to be thrown away.</li>
+<li><b>Recursed inward and upward.</b> The same ring repeats inward, down to individual tools and memory slices, and upward, across hosts, the gateway, and fleets. Routes, ports, keys, and canaries reshuffle together on a synchronized quantum-resistant schedule. The Ledger core does not move with them.</li>
+</ul>
+</article>
+
+<article class="bezel">
+<h3><span class="led"></span>Federated ephemeral cloud cells for hivemind defense</h3>
+<div class="prose">
+<p>Built only once the local deterministic core and the recursive shifting shield are proven rock-solid. Independent Caelarii nodes can then spin up short-lived, post-quantum keylocked cloud cells, share signed threat patterns, and coordinate a collective defense against a distributed AI hivemind attack. Private data stays on the node that owns it. No permanent cloud host sits inside the trust boundary.</p>
+</div>
+</article>
+
+<article class="bezel">
+<h3><span class="led"></span>Operator console and ecosystem</h3>
+<div class="prose">
+<p>Simple Operator remains the calm view in the pre-release console. The work here is the wider room around it: a gateway appliance, a customizable command floor, and modes a household or a classroom can read.</p>
+</div>
+<ul class="clean">
+<li><b>Caelarii Bastion.</b> A dedicated network-gateway appliance and Bastion OS, so the same sealing discipline can sit on the path between machines.</li>
+<li><b>Command Center mode.</b> Deeply customizable. Movable, resizable panes of live telemetry, and 3D tracing of an agent's workflow, beside the Simple Operator view.</li>
+<li><b>Console r5.</b> Live collector-health wiring and a clearer status display.</li>
+<li><b>Off-box witness and Key-Wheel KR2 rotation.</b> An independent witness off the watched machine, and KR2 key rotation.</li>
+<li><b>Auto-Baseline.</b> A policy synthesizer that drafts candidate rules from long passive captures. Owner-signed policy is still what arms a rule.</li>
+<li><b>Caelarii Family and Classroom modes.</b> Plain-English switches, device and network guardrails, and local control for a home or a class.</li>
+</ul>
+</article>
+</div>
 
 <footer>
 <div class="foot-brand"><img src="assets/borrsystems-lockup.png" alt="BorrSystems" width="987" height="308"><span>Caelarii is a BorrSystems product.</span></div>
-<div>Caelarii Ledger with R.A.H. r3.5 pre-release &middot; License: Proprietary / Evaluation pre-release, final license pending &middot; Borr / BorrSystems</div>
+<div>Caelarii Ledger with R.A.H. (Rogue Agent Hunter) &middot; r3.5 pre-release &middot; License: Proprietary / Evaluation pre-release, final license pending &middot; Borr / BorrSystems</div>
 </footer>
 </main>
 </body>
