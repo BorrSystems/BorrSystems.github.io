@@ -71,7 +71,7 @@
 <div class="grid g3 roles">
 <div><b>Ledger</b><p>Memory and nervous system. Governance, custody of local memory, and the seal chain.</p></div>
 <div><b>R.A.H.</b><p>Immune response. Rogue Agent Hunter: staged, reversible containment under your owner key.</p></div>
-<div><b>Outer shell</b><p>The recursive shifting defense. In development. It moves around a fixed Ledger core.</p></div>
+<div><b>Outer shell</b><p>The recursive shifting defense, in development, moves around a fixed Ledger core. Federated cloud cells wait until this shell is proven.</p></div>
 </div>
 </div>
 
@@ -115,7 +115,7 @@
 <div class="grid cases">
 <article class="bezel usecase"><span class="idx">01</span><h3>Autonomous AI agents and local workstations</h3><p>The failures that matter here are concrete: prompt injection that steers a tool call, a tampered tool, a runaway loop, credential theft from a file the agent can read, and memory that has been poisoned so later answers rest on a lie. The Ledger's foundation job is action provenance &mdash; what ran, and the tamper-proof digital seal linked to the one before it. Rogue Agent Hunter's foundation job is to hold, block, freeze, or seal the network before a bad step spreads, and to kill a program only under owner-signed policy. Naming the exact prompt and tool in one continuous trace, and refusing to promote poisoned memory, are in development. So is deterministic fleet scheduling: local code runs the checks at zero AI tokens, a signed wake goes out only when work is due, and Rogue Agent Hunter blocks runaway loops and off-schedule wakes.</p></article>
 <article class="bezel usecase"><span class="idx">02</span><h3>Local-first personal and small-team infrastructure</h3><p>A home lab or a small team that will not ship telemetry to a vendor still needs to see its Windows and Linux machines and the network between them, and still needs containment it can tune. Today the audit console stays on the machine, with zero internet exposure, and the ladder is customizable to that system's own requirements. Full host, network, and cross-machine visibility &mdash; including the LAN path &mdash; is the visibility work under Coming next. Fleet scheduling, also in development, keeps reminders and condition checks on the machine and seals each wake to the Ledger. The design does not add a cloud account to make the record exist.</p></article>
-<article class="bezel usecase"><span class="idx">03</span><h3>High-assurance labs and regulated environments</h3><p>These rooms need evidence a second party can check, and rules of engagement a person signed. The seal chain is tamper-evident in the r3.5 foundation. Owner-signed policy is the rule of engagement for every containment step, including kill. Quantum-resistant keylocks, hardware-isolated local quarantine, and a defense surface that keeps moving are in development. They wrap the same Ledger core. They do not replace the owner key or the deterministic contract.</p></article>
+<article class="bezel usecase"><span class="idx">03</span><h3>High-assurance labs and regulated environments</h3><p>These rooms need evidence a second party can check, and rules of engagement a person signed. The seal chain is tamper-evident in the r3.5 foundation. Owner-signed policy is the rule of engagement for every containment step, including kill. Quantum-resistant keylocks, hardware-isolated local quarantine, and a defense surface that keeps moving are in development. They wrap the same Ledger core. They do not replace the owner key or the deterministic contract. Later, and only after that core and shield are proven, federated cloud cells can share signed threat patterns across independent nodes, with private data kept on the owning node.</p></article>
 <article class="bezel usecase"><span class="idx">04</span><h3>Families and classrooms</h3><p>The person at the keyboard should be able to read the switch. Family and Classroom modes &mdash; plain-English operator controls, guardrails for devices and the network, and local oversight &mdash; are in development. They are aimed at the same local console and the same owner key. Oversight stays in the room. The design does not add a cloud service watching the household or the class.</p></article>
 </div>
 
@@ -178,6 +178,13 @@
 <li><b>Hardware-isolated local quarantine.</b> Disposable local virtual machines boot from a clean snapshot. A deep operating-system exploit stays inside the machine that was meant to be thrown away.</li>
 <li><b>Recursed inward and upward.</b> The same ring repeats inward, down to individual tools and memory slices, and upward, across hosts, the gateway, and fleets. Routes, ports, keys, and canaries reshuffle together on a synchronized quantum-resistant schedule. The Ledger core does not move with them.</li>
 </ul>
+</article>
+
+<article class="bezel">
+<h3><span class="led"></span>Federated ephemeral cloud cells for hivemind defense</h3>
+<div class="prose">
+<p>Built only once the local deterministic core and the recursive shifting shield are proven rock-solid. Independent Caelarii nodes can then spin up short-lived, post-quantum keylocked cloud cells, share signed threat patterns, and coordinate a collective defense against a distributed AI hivemind attack. Private data stays on the node that owns it. No permanent cloud host sits inside the trust boundary.</p>
+</div>
 </article>
 
 <article class="bezel">
