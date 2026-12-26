@@ -105,3 +105,18 @@ ul.clean li b{color:var(--txt)}
 .pointer{max-width:72ch;margin:16px 0 0;color:var(--dim)}
 .proof-notes{margin-top:18px}
 .spine .st{min-width:0}
+
+/* Evidence badges */
+.badge{display:inline-block;margin:0 0 0 6px;padding:2px 6px;border-radius:3px;font:700 10px/1.35 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.08em;vertical-align:middle;white-space:nowrap}
+.badge.proven{color:#06140b;background:var(--green);box-shadow:0 0 8px #5dff8a44}
+.badge.tested{color:#1a1204;background:var(--amber);box-shadow:0 0 8px #ffb84a44}
+.badge.design{color:var(--dim);background:#0a0d0b;border:1px solid var(--hi)}
+.badges{display:inline-flex;gap:4px;margin-left:6px;vertical-align:middle}
+.badges .badge{margin-left:0}
+.evidence-key{max-width:78ch;color:var(--dim);margin:0 0 16px;font-size:14px}
+.evidence-key .badge{margin-left:0;margin-right:4px}
+.proof-label{margin:0 0 12px;color:var(--dim);font-size:13px}
+.proof-label .badge,.prose p .badge,.bezel p .badge,ul.clean li .badge{margin-left:4px}
+.bezel>b{color:var(--txt)}
+.bezel>.badge+p,.bezel>.badges+p{margin-top:10px}
+.bezel code,.prose code{font-size:.92em;color:#b6f5c9}
